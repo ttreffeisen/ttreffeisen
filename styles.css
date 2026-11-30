@@ -1,0 +1,47 @@
+body{
+    background-image:url("images/backgroundimage.jpg");
+}
+
+h1 {
+    font-family:arial;
+    color:white;
+    background-color:indianred;
+    text-align:center;
+    width:800px;
+}
+
+.pinkbox {
+    width:800px;
+    margin-left:auto;
+    margin-right:auto;
+    background-color:pink;
+    padding-bottom:20px;
+}
+.centering {
+    text-align:center;
+}
+.imgsize {
+    width:175px;
+    height:175px;
+    display:inline-block;
+    margin-left:auto;
+    margin-right:auto;
+    padding:20px;
+}
+.tablecenter {
+    text-align:center;
+    width:450px;
+    margin-left:auto;
+    margin-right:auto;
+    border: 2px solid darkred;
+    border-spacing:0px;
+}
+td, th{
+    border: 1px solid darkred;
+    border-spacing: 0px;
+}
+
+.headernames {
+    background-color:indianred;
+    color:white;
+}
